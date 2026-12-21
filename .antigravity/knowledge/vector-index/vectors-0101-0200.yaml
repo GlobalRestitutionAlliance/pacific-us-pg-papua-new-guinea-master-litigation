@@ -1,0 +1,1008 @@
+vector_index:
+  scope: "Papua New Guinea foundational vectors (1884-2026)"
+  total_vectors: 100
+  index_total: 200
+  catalog_items: 10
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "PNG-VEC-0101"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0102"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0103"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0104"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0105"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0106"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0107"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0108"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0109"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0110"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0111"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0112"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0113"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0114"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0115"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0116"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0117"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0118"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0119"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0120"
+    item_id: "PNG-ITEM-0006"
+    period: "1997"
+    subject: "Papua New Guinea"
+    category: "Drought and famine"
+    event: "1997 - Severe drought and frost cause famine conditions across the highlands."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.wfp.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0121"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0122"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0123"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0124"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0125"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0126"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0127"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0128"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0129"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0130"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0131"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0132"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0133"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0134"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0135"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0136"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0137"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0138"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0139"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0140"
+    item_id: "PNG-ITEM-0007"
+    period: "1998"
+    subject: "Papua New Guinea"
+    category: "Tsunami"
+    event: "17 July 1998 - Tsunami strikes the Aitape coast, killing thousands."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.un.org"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0141"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0142"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0143"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0144"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0145"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0146"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0147"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0148"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0149"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0150"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0151"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0152"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0153"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0154"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0155"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0156"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0157"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0158"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0159"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0160"
+    item_id: "PNG-ITEM-0008"
+    period: "1984-2000s"
+    subject: "Papua New Guinea"
+    category: "Mining and environmental harm"
+    event: "1984-2000s - The Ok Tedi mine causes documented riverine tailings impacts on the Fly River system."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0161"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0162"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0163"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0164"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0165"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0166"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0167"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0168"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0169"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0170"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0171"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0172"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0173"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0174"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0175"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0176"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0177"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0178"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0179"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0180"
+    item_id: "PNG-ITEM-0009"
+    period: "1990-2026"
+    subject: "Papua New Guinea"
+    category: "Mining and landowner grievances"
+    event: "1990-2026 - The Porgera gold mine operates amid landowner grievances, benefit-sharing disputes and rights litigation."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.sec.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0181"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0182"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0183"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0184"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0185"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0186"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0187"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0188"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0189"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0190"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0191"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0192"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0193"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0194"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0195"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0196"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0197"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0198"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0199"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0200"
+    item_id: "PNG-ITEM-0010"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Security agreement"
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.state.gov"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE

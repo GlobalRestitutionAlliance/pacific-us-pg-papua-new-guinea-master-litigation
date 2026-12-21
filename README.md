@@ -20,3 +20,8 @@
 - `03_Evidentiary_Exhibits/` - source registries, intake logs, immutable ledger, citation index
 - `99_Archives_and_Manifests/` - review checklists, filing package index
 - `VERIFICATION_KEYS/sha256_manifest.txt` - integrity manifest
+
+> **Bougainville status:** Bougainville is recorded as a distinct self-determining polity
+> (`pacific-pg-bougainville-master-litigation`), not as a Papua New Guinea subunit. References to the
+> 1988-1998 Bougainville War in this repository describe events within PNG's history; they do not
+> assign Bougainville's political status.
