@@ -25,3 +25,5 @@
 > (`pacific-pg-bougainville-master-litigation`), not as a Papua New Guinea subunit. References to the
 > 1988-1998 Bougainville War in this repository describe events within PNG's history; they do not
 > assign Bougainville's political status.
+
+**2026-12-22 update - US datapoints added (owner directive: establish US intervention/imperialism vectors):** `png_oppression_catalog.csv` extended 10 -> **17 items** with 7 new US-specific entries (PNG-ITEM-0011..0017): WWII US basing and wartime labor (1942-45); Chevron Kutubu landowner disputes (1991-2025); ExxonMobil PNG LNG FID/financing (2009-2014); militarized LNG security and landowner conflict (2016-2018); US-PNG Defense Cooperation Agreement (2023, 15-year term, protests at signing); Papua LNG operatorship handover to ExxonMobil with FPIC failures (2026); US EXIM US$3.775B expansion-loan application (2026). Vector index regenerated: **340 vectors = 17 items x 20 families** (PNG-VEC-0001..0340), counts computed by `pipeline/generate_vectors.py`, never hard-coded. All entries RESEARCH_QUEUE / PENDING_PRIMARY_SOURCE; manifest regenerated (133 entries).
