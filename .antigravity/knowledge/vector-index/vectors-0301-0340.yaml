@@ -1,0 +1,408 @@
+vector_index:
+  scope: "Papua New Guinea foundational vectors (1884-2026)"
+  total_vectors: 40
+  index_total: 340
+  catalog_items: 17
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "PNG-VEC-0301"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0302"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0303"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0304"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0305"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0306"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0307"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0308"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0309"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0310"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0311"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0312"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0313"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0314"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0315"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0316"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0317"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0318"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0319"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0320"
+    item_id: "PNG-ITEM-0016"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG expansion) and consent failures"
+    event: "2026 - TotalEnergies hands Papua LNG operatorship to ExxonMobil (October 2026) amid documented failures to meet free, prior and informed consent standards and public-security-force presence at consultations."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.banktrack.org/blog/papua_lng_final_investment_decision_due_amid_indigenous_rights_scandal"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0321"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0322"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Australian archives"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0323"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0324"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0325"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0326"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0327"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0328"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0329"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0330"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0331"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0332"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0333"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0334"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0335"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0336"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0337"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "UN documents"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0338"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0339"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0340"
+    item_id: "PNG-ITEM-0017"
+    period: "2026"
+    subject: "Papua New Guinea"
+    category: "Public financing of extraction"
+    event: "2026 - The US Export-Import Bank receives an application for a US$3,775,000,000 direct loan or guarantee for the PNG LNG expansion; civil-society comments cite persistent poverty in Hela and Southern Highlands 12 years into production."
+    evidence_family: "US congressional records"
+    source_anchor: "https://foe.org/resources/comments-to-exim-bank-on-papua-lng/"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE

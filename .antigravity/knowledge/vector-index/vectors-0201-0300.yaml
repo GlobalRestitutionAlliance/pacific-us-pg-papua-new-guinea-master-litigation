@@ -1,0 +1,1008 @@
+vector_index:
+  scope: "Papua New Guinea foundational vectors (1884-2026)"
+  total_vectors: 100
+  index_total: 340
+  catalog_items: 17
+  evidence_families: 20
+  verification_status: PENDING_PRIMARY_SOURCE
+  vectors:
+  - vector_id: "PNG-VEC-0201"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0202"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0203"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0204"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0205"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0206"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0207"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0208"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0209"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0210"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0211"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0212"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0213"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0214"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0215"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0216"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0217"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0218"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0219"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0220"
+    item_id: "PNG-ITEM-0011"
+    period: "1942-1945"
+    subject: "Papua New Guinea"
+    category: "Military basing and wartime labor"
+    event: "1942-1945 - US forces station large numbers of troops and build major bases across PNG during the Southwest Pacific campaign; wartime labor and infrastructure works are carried out under military priority alongside the Allied campaign."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.awm.gov.au"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0221"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0222"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0223"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0224"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0225"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0226"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0227"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0228"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0229"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0230"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0231"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0232"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0233"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0234"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0235"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0236"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0237"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0238"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0239"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0240"
+    item_id: "PNG-ITEM-0012"
+    period: "1991-2025"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (oil)"
+    event: "1991-2025 - Chevron Niugini's Kutubu oil project (first export shipment 1992) proceeds amid landowner benefit-sharing disputes that begin before first oil and continue into the 2020s (PDL 2 dispute; 2025 ultimatum)."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.latimes.com/archives/la-xpm-1992-07-01-fi-1281-story.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0241"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0242"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Australian archives"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0243"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0244"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0245"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0246"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0247"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0248"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0249"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0250"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0251"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0252"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0253"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0254"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0255"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0256"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0257"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "UN documents"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0258"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0259"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0260"
+    item_id: "PNG-ITEM-0013"
+    period: "2009-2014"
+    subject: "Papua New Guinea"
+    category: "Corporate extraction (LNG)"
+    event: "2009-2014 - ExxonMobil-led PNG LNG project reaches final investment decision in December 2009 (circa US$19 billion, online 2014) with export credit agency loan financing; landowner benefit flows lag production."
+    evidence_family: "US congressional records"
+    source_anchor: "https://investor.exxonmobil.com/company-information/press-releases/detail/870/papua-new-guinea-lng-project-clears-final-conditions-to"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0261"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0262"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0263"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0264"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0265"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0266"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0267"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0268"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0269"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0270"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0271"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0272"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0273"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0274"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0275"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0276"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0277"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0278"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0279"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0280"
+    item_id: "PNG-ITEM-0014"
+    period: "2016-2018"
+    subject: "Papua New Guinea"
+    category: "Militarized project security"
+    event: "2016-2018 - PNG deploys troops in December 2016 to protect LNG facilities amid royalty non-payment; by 2018 Hela landowners take up arms over failed benefit-identification processes."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.abc.net.au/news/2016-12-15/png-deploys-military-to-protect-gas-project-stop-tribal-fighting/8125578"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0281"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Academic research and ethnographies"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0282"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Australian archives"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0283"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Corporate filings and annual reports"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0284"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0285"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Indonesian and international press"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0286"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Indonesian court records and verdicts"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0287"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Indonesian government records and statements"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0288"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Japanese occupation records"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0289"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Maps, satellite imagery and census data"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0290"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Military records and open-source imagery"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0291"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Missionary and church records"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0292"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "NGO and human rights commission reports"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0293"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Netherlands colonial and parliamentary archives"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0294"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Oral histories and community submissions"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0295"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Papua New Guinea archives"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0296"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "Presidential papers and FRUS"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0297"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "UN documents"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0298"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "UN human rights bodies and UPR records"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0299"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "UN treaty collection"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
+  - vector_id: "PNG-VEC-0300"
+    item_id: "PNG-ITEM-0015"
+    period: "2023"
+    subject: "Papua New Guinea"
+    category: "Military basing agreement"
+    event: "2023 - The US-PNG Defense Cooperation Agreement is signed 22 May 2023 (15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels) after university protests; parliament ratifies later that year."
+    evidence_family: "US congressional records"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
+    status: RESEARCH_QUEUE
+    verification: PENDING_PRIMARY_SOURCE
