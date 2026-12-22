@@ -8,6 +8,10 @@ CATALOG = os.path.join(D, "00_Master_Knowledge_Base", "png_oppression_catalog.cs
 OUT = os.path.join(D, ".antigravity", "knowledge", "vector-index")
 FAMILIES = ['Academic research and ethnographies', 'Australian archives', 'Corporate filings and annual reports', 'Declassified US records (NARA RG 59/319, CIA CREST)', 'Indonesian and international press', 'Indonesian court records and verdicts', 'Indonesian government records and statements', 'Japanese occupation records', 'Maps, satellite imagery and census data', 'Military records and open-source imagery', 'Missionary and church records', 'NGO and human rights commission reports', 'Netherlands colonial and parliamentary archives', 'Oral histories and community submissions', 'Papua New Guinea archives', 'Presidential papers and FRUS', 'UN documents', 'UN human rights bodies and UPR records', 'UN treaty collection', 'US congressional records']
 
+def esc(s):
+    """Escape for double-quoted YAML scalars (house guard: catalog text may contain quotes/backslashes)."""
+    return str(s).replace("\\", "\\\\").replace('"', '\\"')
+
 def main():
     items = list(csv.DictReader(open(CATALOG, encoding="utf-8")))
     vectors = []
@@ -30,10 +34,10 @@ def main():
                  f"  catalog_items: {len(items)}", f"  evidence_families: {len(FAMILIES)}",
                  "  verification_status: PENDING_PRIMARY_SOURCE", "  vectors:"]
         for v in chunk:
-            lines += [f'  - vector_id: "{v["vector_id"]}"', f'    item_id: "{v["item_id"]}"',
-                      f'    period: "{v["period"]}"', '    subject: "Papua New Guinea"',
-                      f'    category: "{v["category"]}"', f'    event: "{v["event"]}"',
-                      f'    evidence_family: "{v["evidence_family"]}"', f'    source_anchor: "{v["source_anchor"]}"',
+            lines += [f'  - vector_id: "{esc(v["vector_id"])}"', f'    item_id: "{esc(v["item_id"])}"',
+                      f'    period: "{esc(v["period"])}"', '    subject: "Papua New Guinea"',
+                      f'    category: "{esc(v["category"])}"', f'    event: "{esc(v["event"])}"',
+                      f'    evidence_family: "{esc(v["evidence_family"])}"', f'    source_anchor: "{esc(v["source_anchor"])}"',
                       "    status: RESEARCH_QUEUE", "    verification: PENDING_PRIMARY_SOURCE"]
         open(os.path.join(OUT, f"vectors-{lo:04d}-{hi:04d}.yaml"), "w", encoding="utf-8", newline="\n").write("\n".join(lines) + "\n")
     open(os.path.join(OUT, "README.md"), "w", encoding="utf-8", newline="\n").write(

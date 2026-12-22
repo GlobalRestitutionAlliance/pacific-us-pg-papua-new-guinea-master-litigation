@@ -1,8 +1,8 @@
 vector_index:
   scope: "Papua New Guinea foundational vectors (1884-2026)"
   total_vectors: 100
-  index_total: 340
-  catalog_items: 17
+  index_total: 320
+  catalog_items: 16
   evidence_families: 20
   verification_status: PENDING_PRIMARY_SOURCE
   vectors:
@@ -811,9 +811,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Academic research and ethnographies"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0182"
@@ -821,9 +821,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Australian archives"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0183"
@@ -831,9 +831,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Corporate filings and annual reports"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0184"
@@ -841,9 +841,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Declassified US records (NARA RG 59/319, CIA CREST)"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0185"
@@ -851,9 +851,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Indonesian and international press"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0186"
@@ -861,9 +861,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Indonesian court records and verdicts"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0187"
@@ -871,9 +871,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Indonesian government records and statements"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0188"
@@ -881,9 +881,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Japanese occupation records"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0189"
@@ -891,9 +891,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Maps, satellite imagery and census data"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0190"
@@ -901,9 +901,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Military records and open-source imagery"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0191"
@@ -911,9 +911,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Missionary and church records"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0192"
@@ -921,9 +921,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "NGO and human rights commission reports"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0193"
@@ -931,9 +931,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Netherlands colonial and parliamentary archives"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0194"
@@ -941,9 +941,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Oral histories and community submissions"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0195"
@@ -951,9 +951,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Papua New Guinea archives"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0196"
@@ -961,9 +961,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "Presidential papers and FRUS"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0197"
@@ -971,9 +971,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "UN documents"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0198"
@@ -981,9 +981,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "UN human rights bodies and UPR records"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0199"
@@ -991,9 +991,9 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "UN treaty collection"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE
   - vector_id: "PNG-VEC-0200"
@@ -1001,8 +1001,8 @@ vector_index:
     period: "2023"
     subject: "Papua New Guinea"
     category: "Security agreement"
-    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition."
+    event: "2023 - The US and Papua New Guinea sign a Defense Cooperation Agreement amid strategic competition (signed 22 May 2023; 15-year term; transit, maintenance, refueling and prepositioning for US aircraft and vessels); university protests precede signing and parliament ratifies later that year."
     evidence_family: "US congressional records"
-    source_anchor: "https://www.state.gov"
+    source_anchor: "https://www.rfa.org/english/news/pacific/png-us-defense-pact-05222023054019.html"
     status: RESEARCH_QUEUE
     verification: PENDING_PRIMARY_SOURCE

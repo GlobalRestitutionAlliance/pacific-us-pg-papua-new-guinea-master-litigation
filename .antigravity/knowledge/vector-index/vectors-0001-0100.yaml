@@ -1,8 +1,8 @@
 vector_index:
   scope: "Papua New Guinea foundational vectors (1884-2026)"
   total_vectors: 100
-  index_total: 340
-  catalog_items: 17
+  index_total: 320
+  catalog_items: 16
   evidence_families: 20
   verification_status: PENDING_PRIMARY_SOURCE
   vectors:
