@@ -1,5 +1,8 @@
 # Expansion and Audit Log: Republic of Papua New Guinea
 
+## Vector-index placeholder remediation (2026-12-24)
+- **Replaced:** `.antigravity/vector-index/pacific_vector_index.jsonl` - removed 1805 identical placeholder lines (`scaffold|verification-required`, the source of an inaccurate "1,805-Vector Index" claim) and wrote an honest projection of the 320 real YAML-index vectors (computed; Samoa-remediation precedent per `build_samoa_vectors.py`).
+- **Posture:** every projected entry remains `RESEARCH_QUEUE` / `PENDING_PRIMARY_SOURCE`. YAML index authoritative; manifest regenerated.
 ## Release v1.0.2: Continental Prefix Hierarchy Implementation (Strategy 2 & 3)
 - **Date:** 2026-11-01
 - **Release Milestone:** Release v1.0.2
